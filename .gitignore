@@ -55315,14 +55315,3 @@ ml_artifacts/plots/
 *.db
 *.sqlite
 *.sqlite3
-database/*.db
-database/*.sqlite
-database/*.sqlite3
-
-# ==========================================
-# IDEs and Editors
-# ==========================================
-.vscode/
-.idea/
-*.swp
-*.swo
