@@ -55326,29 +55326,3 @@ database/*.sqlite3
 .idea/
 *.swp
 *.swo
-.DS_Store
-Thumbs.db
-
-# ==========================================
-# Misc
-# ==========================================
-*.log
-*.bak
-# ==========================================
-# Python / Backend
-# ==========================================
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
