@@ -53881,29 +53881,3 @@ ml_artifacts/models/trained/*
 !ml_artifacts/models/checkpoints/.gitkeep
 !ml_artifacts/models/trained/.gitkeep
 
-# Ignore heavy logs and plots
-ml_artifacts/logs/
-ml_artifacts/plots/
-
-# ==========================================
-# Database (SQLite)
-# ==========================================
-*.db
-*.sqlite
-*.sqlite3
-database/*.db
-database/*.sqlite
-database/*.sqlite3
-
-# ==========================================
-# IDEs and Editors
-# ==========================================
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-
-# ==========================================
-# Misc
