@@ -53358,24 +53358,3 @@ eggs/
 .eggs/
 lib/
 lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-venv/
-.venv/
-ENV/
-
-# Flask / Environment Variables
-.env
-.flaskenv
-instance/
-*.sqlite3
-
-# ==========================================
-# React / Frontend / Node.js
-# ==========================================
-node_modules/
